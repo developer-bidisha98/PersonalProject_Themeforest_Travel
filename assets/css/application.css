@@ -1,0 +1,242 @@
+body {
+  background: #ffffff;
+  padding: 0;
+  margin: 0;
+  font-family: "open sans", sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  line-height: 30px;
+  overflow-x: hidden;
+  width: 100%;
+  margin: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+ font-family: "Sanchez", serif;
+ color: #585555;
+
+}
+a {
+  transition: all o.3s ease-in-out;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: none;
+}
+a:focus {
+  outline: none;
+}
+ul {
+  margin: 0;
+  padding: 0;
+}
+ul,
+li {
+  list-style: none;
+}
+
+.logoimg{
+  width:90%;
+}
+
+.phoneicon{
+  color:#59C8C2;
+}
+.search{
+  width:133%;
+  border-radius: 17px;
+  padding-left: 14px;
+}
+.searchicon{
+ position: absolute;
+left: 82%;
+ top:42%;
+color: #908989;
+}
+.navbar_ul{
+ margin-left: 32%;
+}
+.second_row{
+  background-color: #BFB3AB;
+}
+.seris{
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.custom-next-btn {
+    width: 27px;
+    height: 27px;
+    /* background-color: rgba(0,0,0,0.6); */
+    border-radius: 50%;
+    border: 2px solid rgb(255, 255, 255);
+    right: 15px;
+    top: 50%;
+    /* transform: translateY(-50%); */
+}
+.custom-next-icon{
+    width: 15px;
+    height: 15px;
+    color: rgb(171, 171, 171);
+    /* clip-path: polygon(0% 0%, 100% 50%, 0% 100%); */
+    margin-left: 3px;
+}
+.custom-prev-btn {
+     width: 27px;
+    height: 27px;
+    /* background-color: rgba(0,0,0,0.6); */
+    border-radius: 50%;
+    border: 2px solid rgb(255, 255, 255);
+    left: 15px;
+    top: 50%;
+    /* transform: translateY(-50%); */
+}
+.custom-prev-icon{
+    width: 15px;
+    height: 15px;
+    color: rgb(171, 171, 171);
+    /* clip-path: polygon(0% 0%, 100% 50%, 0% 100%); */
+    margin-right: 3px;
+   
+}
+.slide{
+  padding-top: 1px;
+}
+.imgtext{
+  background-color: #e2e1e1;
+  position: absolute;
+  top: 106%;
+  left: 9%;
+  
+}
+.labletext{
+  font-size: 14px;
+  font-weight: 700;
+  color: #2f2c2c;
+}
+.headtext{
+  font-weight: 600;
+  font-size: 22px;
+  color: #585555;
+}
+.cardtext{
+  font-size: 15px;
+  color: #555050;
+}
+.cardbtn{
+  background-color:hsl(177, 43%, 49%);
+  font-size: 12px;
+font-weight: 700;
+border-radius: 15px;
+}
+.state{
+  font-family: "open sans", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+.endcardtext{
+  font-size: 12px;
+  color: #555050;
+  line-height: 19px;
+}
+.endcardtitle{
+  font-size: 17px;
+  font-weight: 600;
+  color: #50acb9;
+
+}
+.card{
+   box-shadow: 0 15px 35px rgba(92, 137, 137, 0.1);
+   border: #ffffff;
+}
+.footerhead{
+  font-size: 18px;
+  font-weight: 600;
+}
+.footertext{
+  font-size: 13px;
+  line-height: 22px;
+}
+.footerlist{
+  
+  font-size:12px ;
+}
+.icon{
+  color: #a09b9b;
+  font-size: 20px;
+}
+.footeremail{
+  border-radius: 20px;
+  font-size: 12px;
+  border: 1px solid black;
+  border-right: 0px solid transparent;
+}
+.grptext{
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 20px;
+  border: 1px solid black;
+  background-color: #57C1BB;
+}
+.sec{
+  background-color: #E9E6E0;
+}
+.number{
+  color: #50acb9;
+}
+.destinationbox{
+  width: 150%;  
+  border-radius: 20px;
+  border: 1px solid #625e5e;
+  color: #625e5e;
+  font-size: 13px;
+
+}
+.destinationbox:hover{
+  border-color:  black;
+}
+.destination{
+  color: #2f2c2c;
+  font-size: 13px;
+  font-weight: 600;
+}
+.checkintext, .checkouttext{
+  font-size: 13px;
+  font-weight: 600;
+  color:#2f2c2c ;
+}
+.datepickercheckin, .datepickercheckout{
+  border-radius: 20px;
+  border: 1px solid #625e5e;
+}
+.datepickercheckin:hover{
+  border-color: #000000;
+}
+.datepickercheckout:hover {
+  border-color: #000000;
+}
+input[type="date"]::-webkit-datetime-edit {
+  color: transparent;
+}
+
+input[type="date"]:focus::-webkit-datetime-edit {
+  color: black;
+
+}.roomtext, .adulttext, .childtext{
+  font-size: 13px;
+}
+.radiotext{
+  font-size: 15px;
+}
+.carouselinner{
+  position: absolute;
+  top: 110%;
+  left: 15%;
+  background-color: #ffffff;
+}
